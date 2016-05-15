@@ -1,0 +1,24 @@
+**1. Logistics**
+
+ Product
+ Shipment
+ Customer
+ Location
+ LocationType
+ ProductsInShipment
+ Document
+ DocumentType
+
+
+**2. Point of Sales**
+   
+  Customer
+  Staff 
+  SalesOutlet
+  Product
+  SalesTransaction
+  PaymentMethod
+  Payment
+  ProductInTransaction
+
+  
