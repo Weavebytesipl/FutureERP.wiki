@@ -21,4 +21,6 @@
   * Payment
   * ProductInTransaction
 
-  
+**  3. Retail**
+
+todo...
