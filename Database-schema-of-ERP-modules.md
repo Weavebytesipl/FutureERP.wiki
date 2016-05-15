@@ -21,6 +21,18 @@
   * Payment
   * ProductInTransaction
 
-**  3. Retail**
+**3. Retail**
 
-todo...
+* Customer
+* CustomerType
+* Address
+* Event
+* EventType
+* Organization
+* OrganizationType
+* Supplier
+* Staff
+* Document
+* DocumentType
+* Product
+
