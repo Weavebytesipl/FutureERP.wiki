@@ -1,4 +1,4 @@
-**Login**
+**1. Login**
 
 http://business-futureerp.rhcloud.com/api/login/
 
@@ -23,7 +23,7 @@ error response:-
 Type: POST
 
 
-**Get Notes Categories**
+**2. Get Notes Categories**
 
 http://business-futureerp.rhcloud.com/notes/categories/2/
 
@@ -34,7 +34,8 @@ http://business-futureerp.rhcloud.com/notes/categories/<user_id>/
 response:
 [{"id":1,"name":"Work","user":2},{"id":3,"name":"Shopping","user":2},{"id":4,"name":"Dance","user":2}]
 
-**Register**
+**3. Register**
+
 http://business-futureerp.rhcloud.com/api/register/
 
 Fields:-
